@@ -27,9 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am **Qiannan Zhao**, a researcher with a background in clinical medicine and diagnostic radiology. I completed a seven-year integrated Bachelor-to-Master program in Clinical Medicine at Dalian Medical University, China, where I completed clinical rotations, received diagnostic radiology training, and obtained my radiologist license.
+I am **Qiannan Zhao**, a researcher with a background in clinical medicine and diagnostic radiology. I completed a seven-year integrated Bachelor-to-Master program in **Clinical Medicine** at Dalian Medical University, China, in **2017**. The program included foundational coursework and laboratory training in basic medical sciences, clinical medicine, and biomedical sciences, followed by clinical rotations and specialty training in clinical departments. My master's training focused on diagnostic radiology, including specialty training at the Department of Radiology, the Second Affiliated Hospital of Dalian Medical University. I also obtained my radiologist license during this period.
 
-In 2022, I received a **PhD in Imaging and Nuclear Medicine** from Sichuan University, with doctoral training in the Department of Radiology at West China Hospital. I subsequently undertook postdoctoral research at West China Hospital, completing my training in 2025. I was awarded the professional titles of **Assistant Researcher in 2022** and **Associate Researcher in 2025**.
+In 2022, I received an **academic Doctor of Medicine degree in Imaging and Nuclear Medicine** from Sichuan University. My doctoral training was conducted in the Department of Radiology at West China Hospital. I subsequently undertook postdoctoral research at West China Hospital, completing my appointment in 2025. I obtained the professional titles of **Assistant Researcher (2022)** and **Associate Researcher (2025)**.
 
 Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
